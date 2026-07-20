@@ -1,0 +1,4 @@
+interface:
+  display_name: "SemanticMark"
+  short_description: "Render expressive Markdown as polished offline HTML"
+  default_prompt: "Use $semantic-mark to render this Markdown as a polished offline HTML page."
