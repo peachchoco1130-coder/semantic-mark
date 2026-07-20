@@ -1,8 +1,16 @@
 # SemanticMark
 
-SemanticMark is a Codex skill and deterministic renderer that turns standard Markdown plus a small set of semantic annotations into polished, responsive, self-contained HTML.
+SemanticMark is a Codex skill and deterministic renderer that turns standard Markdown plus a small set of semantic annotations into responsive, self-contained HTML.
 
 The generated page works offline. It does not depend on CDNs, web fonts, external stylesheets, or JavaScript.
+
+> **Work in progress:** the core renderer is usable, while the visual system is still evolving. The project is actively collecting and testing styles for long-form reading, semantic emphasis, and project presentations.
+
+## Use cases
+
+- Turn Markdown notes and documents into shareable offline pages.
+- Present a project's context, process, decisions, and outcomes with clearer visual rhythm.
+- Add semantic emphasis without replacing editable Markdown with handwritten HTML.
 
 ## Semantic annotations
 
